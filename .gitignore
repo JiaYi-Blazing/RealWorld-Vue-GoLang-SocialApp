@@ -1,0 +1,22 @@
+# Go
+backend/api/bin/
+backend/api/pkg/
+*.exe
+*.out
+*.test
+
+# Vue / 前端 node
+client/node_modules/
+client/dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 环境变量（数据库、密钥放这里，不上传）
+.env
+.env.local
+
+# IDE
+.idea/
+.vs/
+.vscode/settings.json
